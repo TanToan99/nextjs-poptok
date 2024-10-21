@@ -2,10 +2,10 @@ type IconProps = React.HTMLAttributes<SVGElement>;
 import Image from 'next/image';
 
 export const Icons = {
-  logoFull: (props: IconProps) => (
+  logoFull: (props: any) => (
     <Image src="/logofull.png" alt="Full Logo" width={80} height={300} {...props} />
   ),
-  logo: (props: IconProps) => (
+  logo: (props: any) => (
     <Image src="/logo.png" alt="Full Logo" width={80} height={300} {...props} />
   ),
   twitter: (props: IconProps) => (
