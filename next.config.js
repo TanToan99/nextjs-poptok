@@ -1,8 +1,12 @@
+const withBundleAnalyzer = require('@next/bundle-analyzer')({
+  enabled: true,
+});
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    images: {
-        domains: ['lh3.googleusercontent.com'],
-      },
+  images: {
+    domains: ['lh3.googleusercontent.com'],
+  },
 }
 
 module.exports = nextConfig
