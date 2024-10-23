@@ -7,7 +7,8 @@ const nextConfig = {
   images: {
     domains: ['lh3.googleusercontent.com'],
   },
-output: "export"
+  output: "export",
+  images: { unoptimized: true }
 }
 
 module.exports = nextConfig

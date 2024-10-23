@@ -56,7 +56,7 @@ export default function PricingPage() {
               Per Shop Monthly
             </p>
           </div>
-          <Link href="#">
+          <Link href="https://tiktok.poptok.net">
             {/* Get Started */}
             <ShinyButton text="Get Started"/>
           </Link>
