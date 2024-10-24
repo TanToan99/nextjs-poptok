@@ -3,12 +3,13 @@
 @tailwind utilities;
 
 
-/* styles/globals.css */
-@import '~typeface-inter/index.css';
+/* app/globals.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
 
 body {
   font-family: 'Inter', sans-serif;
 }
+
 
 
  
