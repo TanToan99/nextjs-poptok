@@ -1,6 +1,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+/* styles/globals.css */
+@import '~typeface-inter/index.css';
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+
  
 /* @layer base {
   :root {
