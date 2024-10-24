@@ -8,6 +8,8 @@ import MobileNav from "@/components/mobile-nav";
 import { MainNav } from "@/components/main-nav";
 import { buttonVariants } from "@/components/ui/button";
 import Link from "@/node_modules/next/link";
+import { Inter } from '@next/font/google';
+const inter = Inter({ subsets: ['latin'] });
 
 
 export const metadata: Metadata = {
@@ -24,8 +26,8 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body
         className={cn(
-          "relative flex min-h-screen w-full flex-col justify-center scroll-smooth bg-background font-sans antialiased",
-        )}
+          "relative flex min-h-screen w-full flex-col justify-center scroll-smooth bg-background font-sans antialiased"
+        ,inter.className)}
       >
         <ThemeProvider
           attribute="class"
