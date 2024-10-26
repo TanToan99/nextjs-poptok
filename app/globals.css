@@ -47,7 +47,6 @@
   }
 }
 
-
 @layer base {
   * {
     @apply border-border;
@@ -59,15 +58,12 @@
 }
 
 @media (max-width: 639px) {
-
   /* Adjust this value based on your project's breakpoint for small screens */
   .mt-sm-2 {
     margin-top: 0.5rem;
     max-width: 150px;
-
   }
 }
-
 
 .task-list-item::before {
   @apply hidden;

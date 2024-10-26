@@ -1,5 +1,4 @@
-
-import "./globals.css";
+import './globals.css'
 
 import { Space_Grotesk } from 'next/font/google'
 import { Analytics, AnalyticsConfig } from 'pliny/analytics'
@@ -61,7 +60,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const basePath = process.env.BASE_PATH || ''
 
   return (
-    <html suppressHydrationWarning
+    <html
+      suppressHydrationWarning
       lang={siteMetadata.language}
       className={`${space_grotesk.variable} scroll-smooth`}
     >

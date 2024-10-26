@@ -41,7 +41,7 @@ export default function PostLayout({ content, next, prev, children }: LayoutProp
           </header>
           <div className="grid-rows-[auto_1fr] pb-8">
             <div className="xl:col-span-3 xl:row-span-2 xl:pb-0">
-              <div className="mt-10 prose max-w-none pb-8 pt-10 dark:prose-invert">{children}</div>
+              <div className="prose dark:prose-invert mt-10 max-w-none pb-8 pt-10">{children}</div>
             </div>
             {siteMetadata.comments && (
               <div className="pb-6 pt-6 text-center text-gray-700 dark:text-gray-300" id="comment">
