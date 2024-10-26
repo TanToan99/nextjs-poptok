@@ -88,7 +88,7 @@ export default function ListLayoutWithTags({
           {displayPosts.map((post) => {
             const { path, date, title, summary, tags } = post
             return (
-              <li key={path} className="pb-10 pt-10 hover:bg-gray-100">
+              <li key={path} className="pb-10 pt-10">
                 <article>
                   <div className="space-y-2 xl:grid xl:grid-cols-4 xl:items-baseline xl:space-y-0">
                     <dl>
