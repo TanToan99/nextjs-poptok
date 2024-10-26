@@ -2,11 +2,7 @@
 
 import Link from "next/link";
 
-import { cn } from "@/lib/utils";
-import { buttonVariants } from "@/components/ui/button";
-import { Icons } from "@/components/more-icons";
 import ShinyButton from "@/components/magicui/shiny-button";
-import { useRouter } from "next/navigation";
 
 export default function PricingPage() {
 
@@ -26,26 +22,26 @@ export default function PricingPage() {
       </div>
           <ul className="grid gap-3 text-sm text-muted-foreground sm:grid-cols-2">
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" /> Đồng bộ thời gian thực
+              Đồng bộ thời gian thực
             </li>
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" /> Fulfill tự động
+              Fulfill tự động
             </li>
 
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" /> Dashboard phân tích đánh giá
+              Dashboard phân tích đánh giá
             </li>
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" /> Quản lý Payouts
+              Quản lý Payouts
             </li>
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" />  Chốt sổ doanh thu
+              Chốt sổ doanh thu
             </li>
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" /> Thông báo telegram
+              Thông báo telegram
             </li>
             <li className="flex items-center">
-              <Icons.check className="mr-2 h-4 w-4" /> Hỗ trợ 24/7
+              Hỗ trợ 24/7
             </li>
           </ul>
         </div>
