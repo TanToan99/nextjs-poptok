@@ -38,7 +38,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
       <ScrollTopAndComment />
       <article>
         <div className="">
-          <header className="pt-6 pb-4 border-b">
+          <header className="border-b pb-4 pt-6">
             <div className="space-y-1 text-center">
               <dl className="space-y-10">
                 <div>
@@ -93,7 +93,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
               </dd>
             </dl> */}
             <div className="xl:col-span-3 xl:row-span-2 xl:pb-0">
-              <div className="prose dark:prose-invert max-w-none pb-8 pt-10">{children}</div>
+              <div className="prose max-w-none pb-8 pt-10 dark:prose-invert">{children}</div>
             </div>
             <footer>
               <div className="text-sm font-medium leading-5 xl:col-start-1 xl:row-start-2 ">

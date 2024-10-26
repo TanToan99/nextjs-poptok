@@ -9,7 +9,7 @@ import { BorderBeam } from '../components/magicui/border-beam'
 import { buttonVariants } from '../components/ui/button'
 import { cn } from '../lib/utils'
 import PricingPage from '../components/pricing'
-import Image from 'next/image';
+import Image from 'next/image'
 
 const MAX_DISPLAY = 5
 
