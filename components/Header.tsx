@@ -9,7 +9,7 @@ import Image from 'next/image'
 
 const Header = () => {
   const headerClass =
-    'container p-5 sticky top-0 z-50 flex items-center justify-between w-full border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60'
+    'container p-5 sticky top-0 z-50 flex items-center justify-between w-full border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b'
 
   return (
     <header className={headerClass}>

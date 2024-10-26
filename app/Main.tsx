@@ -9,6 +9,7 @@ import { BorderBeam } from '../components/magicui/border-beam'
 import { buttonVariants } from '../components/ui/button'
 import { cn } from '../lib/utils'
 import PricingPage from '../components/pricing'
+import Image from 'next/image';
 
 const MAX_DISPLAY = 5
 
@@ -56,16 +57,23 @@ export default function Home({ posts }) {
             </div>
           </div>
           <div className="relative mx-auto flex flex-col items-center justify-center overflow-hidden rounded-xl md:overflow-auto lg:max-w-[1000px] lg:overflow-auto">
-            {/* <img
+            <Image
               src="/static/images/darkoutput.png"
-              alt="A descriptive text about the hero image" // Update this
-              className="hidden overflow-hidden  rounded-[inherit] border object-contain shadow-lg dark:block md:overflow-auto lg:max-w-[1000px] lg:overflow-auto"
+              alt="Hero image showcasing the theme" // Make it more descriptive
+              className="hidden overflow-hidden rounded-[inherit] border object-contain shadow-lg dark:block md:overflow-auto lg:max-w-[1000px] lg:overflow-auto"
+              layout="responsive" // Optional: Adjust layout as needed
+              width={500} // Set width according to your design
+              height={300} // Set height according to your design
             />
-            <img
+
+            <Image
               src="/static/images/darkoutput.png"
-              alt="A descriptive text about the hero image" // Update this
-              className="block overflow-hidden  rounded-[inherit] border object-contain shadow-lg dark:hidden md:overflow-auto lg:max-w-[1000px] lg:overflow-auto"
-            /> */}
+              alt="Hero image showcasing the theme" // Make it more descriptive
+              className="block overflow-hidden rounded-[inherit] border object-contain shadow-lg dark:hidden md:overflow-auto lg:max-w-[1000px] lg:overflow-auto"
+              layout="responsive" // Optional: Adjust layout as needed
+              width={500} // Set width according to your design
+              height={300} // Set height according to your design
+            />
 
             <BorderBeam size={250} />
           </div>
@@ -83,7 +91,7 @@ export default function Home({ posts }) {
         <BentoDemo />
       </section>
       <section
-        id="features"
+        id="pricing"
         className="container space-y-6 bg-slate-50 py-8 dark:bg-transparent md:py-12 lg:py-10"
       >
         <div className="space-y-2 pb-8 pt-6 md:space-y-5">
@@ -121,7 +129,7 @@ export default function Home({ posts }) {
                         <div>
                           <h2 className="text-2xl font-bold leading-8 tracking-tight">
                             <Link
-                              href={`/blogs/${slug}`}
+                              href={`/blog/${slug}`}
                               className="text-gray-900 dark:text-gray-100"
                             >
                               {title}
@@ -139,7 +147,7 @@ export default function Home({ posts }) {
                       </div>
                       <div className="text-base font-medium leading-6">
                         <Link
-                          href={`/blogs/${slug}`}
+                          href={`/blog/${slug}`}
                           className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
                           aria-label={`Read more: "${title}"`}
                         >

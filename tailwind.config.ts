@@ -5,8 +5,10 @@ const config = {
   content: [
     './pages/**/*.{ts,tsx}',
     './components/**/*.{ts,tsx}',
+    './layouts/**/*.{js,ts,tsx}',
     './app/**/*.{ts,tsx}',
     './src/**/*.{ts,tsx}',
+    './data/**/*.mdx',
   ],
   prefix: '',
   theme: {
@@ -102,7 +104,7 @@ const config = {
       },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [require('@tailwindcss/forms'), require('tailwindcss-animate'),require('@tailwindcss/typography')],
 } satisfies Config
 
 export default config

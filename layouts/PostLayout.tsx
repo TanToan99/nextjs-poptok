@@ -38,12 +38,11 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
       <ScrollTopAndComment />
       <article>
         <div className="">
-          <header className="pt-6 xl:pb-6">
+          <header className="pt-6 pb-4 border-b">
             <div className="space-y-1 text-center">
               <dl className="space-y-10">
                 <div>
-                  <dt className="sr-only">Published on</dt>
-                  <dd className="text-base font-medium leading-6 text-gray-500 dark:text-gray-400">
+                  <dd className="text-xs font-medium leading-6 text-gray-500 dark:text-gray-400">
                     <time dateTime={date}>
                       {new Date(date).toLocaleDateString(siteMetadata.locale, postDateTemplate)}
                     </time>
@@ -56,10 +55,10 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
             </div>
           </header>
           <div className="container grid-rows-[auto_1fr] pb-8">
-            <dl className="pt-6xl:pt-11 pb-10 ">
+            {/* <dl className="pt-6 xl:pt-5 pb-2  border-b">
               <dt className="sr-only">Authors</dt>
               <dd>
-                <ul className="mt-4 flex flex-wrap justify-center gap-4 sm:space-x-12 xl:block xl:space-x-0 xl:space-y-8">
+                <ul className="mt-4 flex flex-wrap justify-center gap-4 sm:space-x-12 xl:space-x-0 xl:space-y-8">
                   {authorDetails.map((author) => (
                     <li className="flex items-center space-x-2" key={author.name}>
                       {author.avatar && (
@@ -92,7 +91,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
                   ))}
                 </ul>
               </dd>
-            </dl>
+            </dl> */}
             <div className="xl:col-span-3 xl:row-span-2 xl:pb-0">
               <div className="prose dark:prose-invert max-w-none pb-8 pt-10">{children}</div>
             </div>
@@ -139,9 +138,9 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
                 <Link
                   href={`/${basePath}`}
                   className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
-                  aria-label="Back to the blog"
+                  aria-label="Quay lại"
                 >
-                  &larr; Back to the blog
+                  &larr; Quay lại
                 </Link>
               </div>
             </footer>
