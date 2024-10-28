@@ -20,6 +20,9 @@ const config = {
       },
     },
     extend: {
+      zIndex: {
+        '1000': '1000',
+      },
       keyframes: {
         'shine-pulse': {
           '0%': {
