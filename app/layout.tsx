@@ -95,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <link rel="alternate" type="application/rss+xml" href={`${basePath}/feed.xml`} />
       <body className="relative flex w-full flex-col justify-center scroll-smooth bg-background font-sans antialiased">
         <ThemeProviders>
-        <ScrollTopAndComment />
+          <ScrollTopAndComment />
           <Header />
           <SectionContainer>
             <SearchProvider searchConfig={siteMetadata.search as SearchConfig}>

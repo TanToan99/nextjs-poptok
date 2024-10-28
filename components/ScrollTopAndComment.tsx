@@ -4,15 +4,15 @@ import siteMetadata from '@/data/siteMetadata'
 import { useEffect, useState } from 'react'
 
 const handleOnFacebook = () => {
-  const urlToShare = "https://www.facebook.com/poptok.net";
-  window.open(urlToShare, '_blank');
-};
+  const urlToShare = 'https://www.facebook.com/poptok.net'
+  window.open(urlToShare, '_blank')
+}
 
 // Function to share on Telegram
 const handleOnTelegram = () => {
-  const urlToShare = "https://t.me/poptokshop"; // Replace with your URL
-  window.open(urlToShare, '_blank');
-};
+  const urlToShare = 'https://t.me/poptokshop' // Replace with your URL
+  window.open(urlToShare, '_blank')
+}
 
 const ScrollTopAndComment = () => {
   const [show, setShow] = useState(false)
@@ -34,9 +34,7 @@ const ScrollTopAndComment = () => {
     document.getElementById('comment')?.scrollIntoView()
   }
   return (
-    <div
-      className={`fixed flex bottom-8 right-8 flex-col gap-3 z-[1000]`}
-    >
+    <div className={`fixed bottom-8 right-8 z-[1000] flex flex-col gap-3`}>
       <button
         aria-label="Scroll To Comment"
         onClick={handleOnTelegram}
@@ -56,7 +54,8 @@ const ScrollTopAndComment = () => {
         <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
           <g>
             <path d="M24,12.073c0,5.989-4.394,10.954-10.13,11.855v-8.363h2.789l0.531-3.46H13.87V9.86c0-0.947,0.464-1.869,1.95-1.869h1.509   V5.045c0,0-1.37-0.234-2.679-0.234c-2.734,0-4.52,1.657-4.52,4.656v2.637H7.091v3.46h3.039v8.363C4.395,23.025,0,18.061,0,12.073   c0-6.627,5.373-12,12-12S24,5.445,24,12.073z" />
-          </g>        </svg>
+          </g>{' '}
+        </svg>
       </button>
       <button
         aria-label="Scroll To Top"
