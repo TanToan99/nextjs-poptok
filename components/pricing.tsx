@@ -29,7 +29,7 @@ export default function PricingPage() {
         </div>
         <div className="flex flex-col gap-4 text-center">
           <div>
-            <h4 className="text-7xl font-bold">$2.99</h4>
+            <h4 className="text-7xl font-bold">$3.99</h4>
             <p className="text-sm font-medium text-muted-foreground">Per Shop Monthly</p>
           </div>
           <Link href="https://tiktok.poptok.net">
