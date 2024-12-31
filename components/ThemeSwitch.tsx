@@ -53,8 +53,8 @@ const ThemeSwitch = () => {
   // When mounted on client, now we can show the UI
   useEffect(() => setMounted(true), [])
 
-  return (
-    <div className="mr-5 flex items-center">
+  return ( 
+    <div className="flex items-center">
       <Menu as="div" className="relative inline-block text-left">
         <div className="hover:text-primary-500 dark:hover:text-primary-400 flex items-center justify-center">
           <Menu.Button aria-label="Theme switcher">

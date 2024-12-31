@@ -90,8 +90,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         color="#5bbad5"
       />
       <meta name="msapplication-TileColor" content="#000000" />
-      <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff" />
-      <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000" />
+      <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8f8" />
+      <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202124" />
       <link rel="alternate" type="application/rss+xml" href={`${basePath}/feed.xml`} />
       <body className="relative flex w-full flex-col justify-center scroll-smooth bg-background font-sans antialiased">
         <ThemeProviders>
