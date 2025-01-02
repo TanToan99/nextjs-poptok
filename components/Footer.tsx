@@ -1,35 +1,65 @@
+'use client'
+
 import Link from './Link'
 import siteMetadata from '@/data/siteMetadata'
 import SocialIcon from '@/components/social-icons'
+import { FeedbackIcon } from './social-icons/icons'
 
 export default function Footer() {
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth', // Cuộn một cách mượt mà
+    })
+  }
+
   return (
-    <footer>
-      <div className="mt-16 flex flex-col items-center">
-        <div className="mb-3 flex space-x-4">
-          <SocialIcon kind="mail" href={`mailto:${siteMetadata.email}`} size={6} />
-          <SocialIcon kind="github" href={siteMetadata.github} size={6} />
-          <SocialIcon kind="facebook" href={siteMetadata.facebook} size={6} />
-          <SocialIcon kind="youtube" href={siteMetadata.youtube} size={6} />
-          <SocialIcon kind="linkedin" href={siteMetadata.linkedin} size={6} />
-          <SocialIcon kind="twitter" href={siteMetadata.twitter} size={6} />
-          <SocialIcon kind="x" href={siteMetadata.x} size={6} />
-          <SocialIcon kind="instagram" href={siteMetadata.instagram} size={6} />
-          <SocialIcon kind="threads" href={siteMetadata.threads} size={6} />
-          <SocialIcon kind="medium" href={siteMetadata.medium} size={6} />
+    <footer className="container px-0">
+      <div className="mx-auto mt-16 flex flex-col justify-between rounded-xl bg-white px-10 dark:bg-zinc-900 md:flex-row">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
+          <div className="space-y-2 pb-2 pt-6 md:space-y-5">
+            <h5 className="md:leading-14 font-heading text-xl font-bold leading-9 tracking-tight dark:text-gray-100 sm:text-xl sm:leading-10 md:text-2xl">
+              Giữ kết nối để được ưu tiên trải nghiệm các tính năng mới và các sự kiện hỗ trợ của
+              chúng tôi.
+            </h5>
+            <div className="flex space-x-4">
+              <SocialIcon kind="facebook" href="https://www.facebook.com/poptok.net" />
+              <SocialIcon kind="telegram" href="https://www.facebook.com/poptok.net" />
+            </div>
+          </div>
+
+          <div className="mx-auto flex w-full flex-col gap-4 md:max-w-[58rem]">
+            <div className="flex items-center justify-center gap-4">
+              <FeedbackIcon />
+            </div>
+          </div>
         </div>
-        <div className="mb-2 flex space-x-2 text-sm text-gray-500 dark:text-gray-400">
-          <div>{siteMetadata.author}</div>
-          <div>{` • `}</div>
-          <div>{`© ${new Date().getFullYear()}`}</div>
-          <div>{` • `}</div>
-          <Link href="/">{siteMetadata.title}</Link>
+      </div>
+      <div className="mx-auto mt-5 flex flex-col justify-between rounded-full bg-white px-4 py-4 dark:bg-zinc-900 md:flex-row">
+        <div className="mb-4 ml-4 text-sm text-black dark:text-white md:mb-0">
+          <div className="flex space-x-2">
+            <div>{`© ${new Date().getFullYear()}`}</div>
+            <div>
+              <Link href="/"> {siteMetadata.title}</Link>
+            </div>
+          </div>
+          <div>Developed by @{siteMetadata.author}</div>
         </div>
-        {/* <div className="mb-8 text-sm text-gray-500 dark:text-gray-400">
-          <Link href="https://github.com/timlrx/tailwind-nextjs-starter-blog">
-            Tailwind Nextjs Theme
+        <div className="mr-4 flex flex-wrap justify-center space-x-2 text-sm md:justify-end">
+          <Link href="/policy" className="text-gray-500 dark:text-gray-400">
+            Chính sách
           </Link>
-        </div> */}
+          <button
+            onClick={(e) => {
+              e.preventDefault()
+              scrollToTop()
+            }}
+            className="cursor-pointer text-black dark:text-white"
+            aria-label="Scroll to top" // Adds an accessible label
+          >
+            Trở về đầu trang
+          </button>
+        </div>
       </div>
     </footer>
   )

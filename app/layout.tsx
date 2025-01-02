@@ -1,6 +1,5 @@
 import './globals.css'
 
-import { Space_Grotesk } from 'next/font/google'
 import { Analytics, AnalyticsConfig } from 'pliny/analytics'
 import { SearchProvider, SearchConfig } from 'pliny/search'
 import Header from '@/components/Header'
@@ -9,13 +8,6 @@ import Footer from '@/components/Footer'
 import siteMetadata from '@/data/siteMetadata'
 import { ThemeProviders } from './theme-providers'
 import { Metadata } from 'next'
-import ScrollTopAndComment from '@/components/ScrollTopAndComment'
-
-const space_grotesk = Space_Grotesk({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-space-grotesk',
-})
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteMetadata.siteUrl),
@@ -61,11 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const basePath = process.env.BASE_PATH || ''
 
   return (
-    <html
-      suppressHydrationWarning
-      lang={siteMetadata.language}
-      className={`${space_grotesk.variable} scroll-smooth`}
-    >
+    <html suppressHydrationWarning lang={siteMetadata.language} className={`scroll-smooth`}>
       <link
         rel="apple-touch-icon"
         sizes="76x76"
@@ -93,16 +81,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8f8" />
       <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202124" />
       <link rel="alternate" type="application/rss+xml" href={`${basePath}/feed.xml`} />
-      <body className="relative flex w-full flex-col justify-center scroll-smooth bg-background font-sans antialiased">
+      <body
+        className="relative flex w-full flex-col justify-center scroll-smooth bg-background font-sans antialiased"
+        style={{ fontFamily: 'Helvetica Neue, Arial, sans-serif' }}
+      >
         <ThemeProviders>
-          <ScrollTopAndComment />
           <Header />
           <SectionContainer>
             <SearchProvider searchConfig={siteMetadata.search as SearchConfig}>
               <main className="mb-auto">{children}</main>
             </SearchProvider>
-            <Footer />
           </SectionContainer>
+          <Footer />
         </ThemeProviders>
       </body>
     </html>
