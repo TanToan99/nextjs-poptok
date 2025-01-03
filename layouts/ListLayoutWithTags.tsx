@@ -10,6 +10,7 @@ import Link from '@/components/Link'
 import Tag from '@/components/Tag'
 import siteMetadata from '@/data/siteMetadata'
 import tagData from 'app/tag-data.json'
+import { HeaderPost } from '../components/social-icons/icons'
 
 interface PaginationProps {
   totalPages: number
@@ -77,51 +78,71 @@ export default function ListLayoutWithTags({
 
   return (
     <>
-      <div className="pt-6">
-        <h1 className="md:leading-14 text-xl font-extrabold leading-9 tracking-tight text-gray-900 dark:text-gray-100 sm:text-2xl sm:leading-10 md:text-3xl">
-          {title}
-        </h1>
+      <div className="flex flex-col items-start divide-y divide-gray-200 dark:divide-gray-700 md:flex-row md:space-x-6 md:divide-y-0">
+        <div className="flex max-w-lg flex-wrap">
+          {tagKeys.length === 0 && 'No tags found.'}
+          {sortedTags.map((t) => {
+            return (
+              <div key={t} className="mb-2 mr-5 mt-2">
+                <Tag text={t} />
+                <Link
+                  href={`/tags/${slug(t)}`}
+                  className="-ml-2 text-sm font-semibold uppercase text-gray-600 dark:text-gray-300"
+                  aria-label={`View posts tagged ${t}`}
+                ></Link>
+              </div>
+            )
+          })}
+        </div>
       </div>
 
       <div>
-        <ul className="divide-y divide-gray-200 dark:divide-gray-700">
+        <ul className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 xl:gap-16">
           {displayPosts.map((post) => {
             const { path, date, title, summary, tags } = post
             return (
-              <li key={path} className="pb-10 pt-10">
-                <article>
-                  <div className="space-y-2 xl:grid xl:grid-cols-4 xl:items-baseline xl:space-y-0">
-                    <dl>
-                      <dd className="text-xs font-medium leading-6 text-gray-500 dark:text-gray-400">
-                        <time dateTime={date}>{formatDate(date, siteMetadata.locale)}</time>
-                      </dd>
-                    </dl>
-                    <div className="space-y-5 xl:col-span-3">
-                      <div className="space-y-6">
+              <li key={path}>
+                <article className="min-h-[300px] rounded-xl border border-gray-100 dark:border-gray-800">
+                  {' '}
+                  {/* Adjust the height as needed */}
+                  <div className="space-y-2 xl:grid xl:grid-cols-1 xl:items-baseline xl:space-y-0">
+                    {/* Hình ảnh mặc định (SVG) */}
+                    <div className="">
+                      <HeaderPost />
+                    </div>
+
+                    <div className="space-y-5 p-3  xl:col-span-1">
+                      <div className="min-h-[70px] space-y-6">
                         <div>
-                          <h2 className="text-2xl font-bold leading-8 tracking-tight">
-                            <Link href={`/${path}`} className="text-gray-900 dark:text-gray-100">
+                          <h2 className="text-xl font-bold leading-8 tracking-tight">
+                            <Link
+                              href={`/blog/${slug}`}
+                              className="text-gray-900 dark:text-gray-100"
+                            >
                               {title}
                             </Link>
                           </h2>
-                          <div className="flex flex-wrap ">
-                            {tags.map((tag) => (
-                              <Tag key={tag} text={'#' + tag} />
-                            ))}
-                          </div>
-                        </div>
-                        <div className="prose max-w-none text-gray-500 dark:text-gray-400">
-                          {summary}
                         </div>
                       </div>
-                      <div className="text-base font-medium leading-6">
+                      <div className="flex flex-wrap">
+                        {tags.map((tag) => (
+                          <Tag key={tag} text={tag} />
+                        ))}
+                      </div>
+                      <div className="flex items-center justify-between text-xs font-medium leading-6 md:text-base">
                         <Link
-                          href={`/${path}`}
-                          className="text-primary-500 hover:text-primary-600 dark:hover:text-primary-400"
+                          href={`/blog/${slug}`}
+                          className="text-gray-500 hover:text-blue-600"
                           aria-label={`Read more: "${title}"`}
                         >
                           Đọc thêm &rarr;
                         </Link>
+
+                        <dl>
+                          <dd className="text-base font-medium leading-6 text-blue-600">
+                            <time dateTime={date}>{formatDate(date, siteMetadata.locale)}</time>
+                          </dd>
+                        </dl>
                       </div>
                     </div>
                   </div>

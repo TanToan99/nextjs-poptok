@@ -14,8 +14,8 @@ export default function Footer() {
   }
 
   return (
-    <footer className="container px-0">
-      <div className="mx-auto mt-16 flex flex-col justify-between rounded-xl bg-white px-10 dark:bg-zinc-900 md:flex-row">
+    <footer className=" mx-3 px-0 lg:mx-0">
+      <div className="container mx-auto mt-16 flex flex-col justify-between rounded-xl bg-white px-10 dark:bg-zinc-900 md:flex-row">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
           <div className="space-y-2 pb-2 pt-6 md:space-y-5">
             <h5 className="md:leading-14 font-heading text-xl font-bold leading-9 tracking-tight dark:text-gray-100 sm:text-xl sm:leading-10 md:text-2xl">
@@ -35,8 +35,8 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="mx-auto mt-5 flex flex-col justify-between rounded-full bg-white px-4 py-4 dark:bg-zinc-900 md:flex-row">
-        <div className="mb-4 ml-4 text-sm text-black dark:text-white md:mb-0">
+      <div className="container mx-auto mt-5 flex flex-col justify-between rounded-full bg-white px-4 py-4 dark:bg-zinc-900 md:flex-row">
+        <div className="ml-4 text-sm text-black dark:text-white md:mb-0">
           <div className="flex space-x-2">
             <div>{`© ${new Date().getFullYear()}`}</div>
             <div>
@@ -45,20 +45,20 @@ export default function Footer() {
           </div>
           <div>Developed by @{siteMetadata.author}</div>
         </div>
-        <div className="mr-4 flex flex-wrap justify-center space-x-2 text-sm md:justify-end">
+        <div className="mr-4 mt-4 flex hidden flex-wrap justify-center space-x-2 text-sm md:block md:justify-end">
           <Link href="/policy" className="text-gray-500 dark:text-gray-400">
             Chính sách
           </Link>
-          <button
+          {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
+          <a
             onClick={(e) => {
-              e.preventDefault()
-              scrollToTop()
+              e.preventDefault() // Ngừng hành vi mặc định của liên kết
+              scrollToTop() // Cuộn lên đầu trang
             }}
             className="cursor-pointer text-black dark:text-white"
-            aria-label="Scroll to top" // Adds an accessible label
           >
             Trở về đầu trang
-          </button>
+          </a>
         </div>
       </div>
     </footer>

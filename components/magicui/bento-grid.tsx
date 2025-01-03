@@ -19,14 +19,14 @@ const BentoCard = ({
   <div
     key={name}
     className={cn(
-      'group relative flex flex-col items-center rounded-xl p-6 text-center ',
-      'transition-shadow duration-300 hover:shadow-lg',
+      'group relative flex flex-col items-center rounded-xl py-2 text-center ',
+      'transition-shadow duration-300',
       className
     )}
   >
     <Icon className="mb-4 h-10 w-10 text-blue-500" />
     <h3 className="text-lg font-semibold text-blue-600">{name}</h3>
-    <p className="mt-2 text-sm text-neutral-500 dark:text-white ">{description}</p>
+    <p className="mt-2 text-sm text-gray-800 dark:text-white ">{description}</p>
   </div>
 )
 

@@ -20,6 +20,9 @@ const config = {
       },
     },
     extend: {
+      scale: {
+        '85': '.85',
+      },
       zIndex: {
         '1000': '1000',
       },

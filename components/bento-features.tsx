@@ -53,13 +53,13 @@ const features = [
     href: '/login',
     cta: 'Learn more',
     background: '',
-    className: 'col-span-4 row-span-2',
+    className: 'col-start-3 lg:col-start-7 col-span-4 row-span-2',
   },
 ]
 
 export async function BentoDemo() {
   return (
-    <BentoGrid className="lg:grid-cols-12">
+    <BentoGrid className="grid-cols-8 lg:grid-cols-12">
       {features.map((feature) => (
         <BentoCard key={feature.name} {...feature} />
       ))}

@@ -1,9 +1,7 @@
-import { Facebook, Threads, Instagram, Medium, Telegram } from './icons'
+import { Facebook, Medium, Telegram } from './icons'
 
 const components = {
   facebook: Facebook,
-  threads: Threads,
-  instagram: Instagram,
   medium: Medium,
   telegram: Telegram,
 }
