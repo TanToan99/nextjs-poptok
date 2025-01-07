@@ -14,7 +14,6 @@ const features = [
     description: 'Quản lý nhiều shop cùng một lúc với dashboard hiển thị đầy đủ thông tin',
     href: '/login',
     cta: 'Bắt đầu ngay',
-    background: <img className="absolute -right-20 -top-20 opacity-60" />,
     className: 'col-span-4 row-span-2',
   },
   {
@@ -23,7 +22,6 @@ const features = [
     description: 'Đội ngũ design chuyên nghiệp design nhanh chóng',
     href: '/login',
     cta: 'Learn more',
-    background: <img className="absolute -right-20 -top-20 opacity-60" />,
     className: 'col-span-4 row-span-2',
   },
   {
@@ -32,7 +30,6 @@ const features = [
     description: 'Phân quyền cho nhiều team nhỏ lẻ, quản lý doanh thu, đơn',
     href: '/login',
     cta: 'Learn more',
-    background: <img className="absolute -right-20 -top-20 opacity-60" />,
     className: 'col-span-4 row-span-2',
   },
   {
@@ -42,7 +39,6 @@ const features = [
       'Hệ thống kết nối với nhiều nhà fulfill để tự động hoá quá trình fulfill giảm thiểu sai sót và tiết kiệm thời gian',
     href: '/login',
     cta: 'Learn more',
-    background: <img className="absolute -right-20 -top-20 opacity-60" />,
     className: 'lg:col-start-3 col-span-4 row-span-2',
   },
   {
@@ -52,7 +48,6 @@ const features = [
       'Hệ thống cập nhật đơn, thông báo telegram, tự động hoá mọi quá trình theo thời gian thực',
     href: '/login',
     cta: 'Learn more',
-    background: '',
     className: 'col-start-3 lg:col-start-7 col-span-4 row-span-2',
   },
 ]
