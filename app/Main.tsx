@@ -22,21 +22,21 @@ export default function Home({ posts }) {
           </div>
 
           {/* Order Banner in Bottom-Right */}
-          <div className="absolute bottom-10 right-10 z-10 mb-10 translate-x-[65%] scale-75 transform rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:translate-x-[25%] dark:border-gray-600 dark:bg-gray-700 md:translate-x-[80%] md:scale-85 lg:translate-x-[50%] lg:scale-100 xl:translate-x-[30%] ">
+          <div className="absolute bottom-10 right-10 z-10 mb-10 translate-x-[65%] scale-75 transform rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:translate-x-[25%] dark:border-gray-600 dark:bg-gray-700 md:translate-x-[80%] md:scale-85 lg:translate-x-[50%] lg:scale-100 xl:translate-x-[30%]">
             <OrderBanner />
           </div>
 
           {/* Revenue Chart */}
-          <div className="absolute  right-10 z-10 mb-10  translate-x-[65%] scale-75 transform rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:translate-x-[20%] dark:border-gray-600 dark:bg-gray-700 md:translate-x-[80%] md:scale-85 lg:translate-x-[50%] lg:scale-100 xl:translate-x-[30%]">
+          <div className="absolute  right-10 z-10 mb-10 translate-x-[65%] scale-75 transform rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:translate-x-[20%] dark:border-gray-600 dark:bg-gray-700 md:translate-x-[80%] md:scale-85 lg:translate-x-[50%] lg:scale-100 xl:translate-x-[30%]">
             <RevChart />
           </div>
 
           {/* Total Revenue in Top-Left */}
           <div className="absolute left-10 top-0 z-10 -translate-x-[75%] scale-75 transform rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:-translate-x-[20%] dark:border-gray-600 dark:bg-gray-700 md:-translate-x-[80%] md:scale-85 lg:-translate-x-[50%] lg:scale-100 xl:-translate-x-[30%]">
-            <OrderLayoutBanner />
-          </div>
-          <div className="absolute bottom-0 left-10 z-10 -translate-x-[45%] scale-75 transform  rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:-translate-x-[20%] dark:border-gray-600 dark:bg-gray-700 md:-translate-x-[80%] md:scale-85 lg:-translate-x-[50%] lg:scale-100 xl:-translate-x-[30%]">
             <TotalRev />
+          </div>
+          <div className="absolute bottom-0 left-10 z-10 -translate-x-[45%] scale-75  transform rounded-lg border border-gray-100 bg-white transition-transform duration-300 hover:-translate-x-[20%] dark:border-gray-600 dark:bg-gray-700 md:-translate-x-[80%] md:scale-85 lg:-translate-x-[50%] lg:scale-100 xl:-translate-x-[30%]">
+            <OrderLayoutBanner />
           </div>
 
           <div className="grid w-full gap-4 text-white ">

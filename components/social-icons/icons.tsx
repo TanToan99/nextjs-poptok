@@ -65,6 +65,82 @@ export function ShopIcon(svgProps: SVGProps<SVGSVGElement>) {
   )
 }
 
+export function PolicyIcon(svgProps: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="18"
+      height="18"
+      viewBox="0 0 18 18"
+      fill="none"
+      {...svgProps}
+    >
+      <path
+        d="M16.5 12.5548V3.50228C16.5 2.60228 15.765 1.93478 14.8725 2.00978H14.8275C13.2525 2.14478 10.86 2.94728 9.525 3.78728L9.3975 3.86978C9.18 4.00478 8.82 4.00478 8.6025 3.86978L8.415 3.75728C7.08 2.92478 4.695 2.12978 3.12 2.00228C2.2275 1.92728 1.5 2.60228 1.5 3.49478V12.5548C1.5 13.2748 2.085 13.9498 2.805 14.0398L3.0225 14.0698C4.65 14.2873 7.1625 15.1123 8.6025 15.8998L8.6325 15.9148C8.835 16.0273 9.1575 16.0273 9.3525 15.9148C10.7925 15.1198 13.3125 14.2873 14.9475 14.0698L15.195 14.0398C15.915 13.9498 16.5 13.2748 16.5 12.5548Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M9 4.11768V15.3677"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M5.8125 6.36768H4.125"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M6.375 8.61768H4.125"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  )
+}
+
+export function PolicyDesignIcon(svgProps: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      {...svgProps}
+    >
+      <path
+        d="M11.6846 4.5835H10.1012C6.1429 4.5835 4.55957 6.16683 4.55957 10.1252V14.8752C4.55957 18.8335 6.1429 20.4168 10.1012 20.4168H14.8512C18.8096 20.4168 20.3929 18.8335 20.3929 14.8752V13.2918"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M20.3217 5.81818C19.348 8.2486 16.9017 11.5578 14.8592 13.1965L13.6084 14.194C13.4501 14.3128 13.2917 14.4078 13.1096 14.479C13.1096 14.3603 13.1017 14.2415 13.0859 14.1148C13.0146 13.5844 12.7771 13.0857 12.3496 12.6661C11.9142 12.2307 11.3917 11.9853 10.8534 11.914C10.7267 11.9061 10.6001 11.8982 10.4734 11.9061C10.5446 11.7082 10.6476 11.5261 10.7821 11.3757L11.7796 10.1248C13.4184 8.08235 16.7355 5.62027 19.158 4.64652C19.5301 4.50402 19.8942 4.61485 20.1238 4.84443C20.3613 5.08193 20.4721 5.4461 20.3217 5.81818Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M13.1175 14.4712C13.1175 15.1679 12.8483 15.8329 12.3496 16.3395C11.9617 16.7275 11.4392 16.9966 10.8137 17.0758L9.25416 17.242C8.40708 17.337 7.67874 16.6166 7.77374 15.7537L7.93999 14.1941C8.09041 12.8087 9.24624 11.922 10.4812 11.8983C10.6079 11.8904 10.7346 11.8983 10.8612 11.9062C11.3996 11.9775 11.9221 12.2229 12.3575 12.6583C12.785 13.0858 13.0225 13.5766 13.0937 14.107C13.1096 14.2337 13.1175 14.3604 13.1175 14.4712Z"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M15.5241 12.4843C15.5241 10.8297 14.1862 9.48389 12.5237 9.48389"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  )
+}
+
 export function DesignIcon(svgProps: SVGProps<SVGSVGElement>) {
   return (
     <svg
@@ -72,6 +148,7 @@ export function DesignIcon(svgProps: SVGProps<SVGSVGElement>) {
       viewBox="0 0 24 24"
       className="h-8 w-8 stroke-black dark:stroke-white"
       fill="none"
+      {...svgProps}
     >
       <g clip-path="url(#clip0_106_5387)">
         <path
@@ -237,6 +314,28 @@ export function VerifyIcon(svgProps: SVGProps<SVGSVGElement>) {
         d="M9 12L11 14L15 10"
         stroke="white"
         stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  )
+}
+export function ArrowLeftIcon(svgProps: SVGProps<SVGSVGElement>) {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="16" viewBox="0 0 15 16" fill="none">
+      <path
+        d="M5.98096 11.7937L2.1872 8L5.98096 4.20624"
+        stroke="#3C4043"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M12.8125 8H2.2938"
+        stroke="#3C4043"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
         stroke-linecap="round"
         stroke-linejoin="round"
       />
@@ -863,12 +962,6 @@ export function Banner(svgProps: SVGProps<SVGSVGElement>) {
           fill-opacity="0.1"
         />
         <path d="M1156.13 530.46V527.069H1156.96V530.46H1156.13Z" fill="white" fill-opacity="0.1" />
-        <path
-          d="M622.933 151.905C622.542 152.513 622.281 153.209 622.107 153.209C621.368 153.165 620.629 152.861 619.891 152.687C620.108 152.296 620.282 151.644 620.543 151.644C621.281 151.644 622.02 151.818 622.933 151.948V151.905Z"
-          fill="white"
-          fill-opacity="0.1"
-        />
-        <path d="M740 212.5L926.5 207L843.5 220H937.5" stroke="white" stroke-width="2" />
       </g>
     </svg>
   )

@@ -10,7 +10,9 @@ import Link from '@/components/Link'
 import Tag from '@/components/Tag'
 import siteMetadata from '@/data/siteMetadata'
 import tagData from 'app/tag-data.json'
-import { HeaderPost } from '../components/social-icons/icons'
+import { ArrowLeftIcon, ArrowRightIcon, HeaderPost } from '../components/social-icons/icons'
+
+import Image from '@/components/Image'
 
 interface PaginationProps {
   totalPages: number
@@ -22,42 +24,67 @@ interface ListLayoutProps {
   initialDisplayPosts?: CoreContent<Blog>[]
   pagination?: PaginationProps
 }
-
 function Pagination({ totalPages, currentPage }: PaginationProps) {
   const pathname = usePathname()
   const basePath = pathname.split('/')[1]
-  const prevPage = currentPage - 1 > 0
-  const nextPage = currentPage + 1 <= totalPages
+
+  const getHref = (page: number) => (page === 1 ? `/${basePath}/` : `/${basePath}/page/${page}`)
 
   return (
-    <div className="space-y-2 pb-8 pt-6 md:space-y-5">
-      <nav className="flex justify-between">
-        {!prevPage && (
-          <button className="cursor-auto disabled:opacity-50" disabled={!prevPage}>
-            Previous
-          </button>
-        )}
-        {prevPage && (
-          <Link
-            href={currentPage - 1 === 1 ? `/${basePath}/` : `/${basePath}/page/${currentPage - 1}`}
-            rel="prev"
-          >
-            Previous
-          </Link>
-        )}
-        <span>
-          {currentPage} of {totalPages}
-        </span>
-        {!nextPage && (
-          <button className="cursor-auto disabled:opacity-50" disabled={!nextPage}>
-            Next
-          </button>
-        )}
-        {nextPage && (
-          <Link href={`/${basePath}/page/${currentPage + 1}`} rel="next">
-            Next
-          </Link>
-        )}
+    <div className="flex items-center justify-center space-y-2 pb-8 pt-6 md:space-y-5">
+      <nav className="flex items-center space-x-2">
+        {/* Nút Previous */}
+        <button
+          className={`rounded-full p-2 ${
+            currentPage === 1
+              ? 'cursor-not-allowed opacity-50'
+              : 'hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600 '
+          }`}
+          disabled={currentPage === 1}
+        >
+          {currentPage > 1 ? (
+            <Link href={getHref(currentPage - 1)} aria-label="Previous page">
+              <ArrowLeftIcon className="h-5 w-5" />
+            </Link>
+          ) : (
+            <ArrowLeftIcon className="h-5 w-5" />
+          )}
+        </button>
+
+        {/* Các trang */}
+        <div className="flex items-center space-x-2">
+          {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
+            <Link
+              key={page}
+              href={getHref(page)}
+              className={`rounded-full px-3 py-1 ${
+                currentPage === page
+                  ? 'bg-blue-600 text-white'
+                  : 'bg-white text-gray-700 hover:bg-gray-300 dark:bg-gray-800'
+              }`}
+            >
+              {page}
+            </Link>
+          ))}
+        </div>
+
+        {/* Nút Next */}
+        <button
+          className={`rounded-full  p-2 ${
+            currentPage === totalPages
+              ? 'cursor-not-allowed opacity-50'
+              : 'hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600'
+          }`}
+          disabled={currentPage === totalPages}
+        >
+          {currentPage < totalPages ? (
+            <Link href={getHref(currentPage + 1)} aria-label="Next page">
+              <ArrowRightIcon className="h-5 w-5" />
+            </Link>
+          ) : (
+            <ArrowRightIcon className="h-5 w-5" />
+          )}
+        </button>
       </nav>
     </div>
   )
@@ -87,7 +114,7 @@ export default function ListLayoutWithTags({
                 <Tag text={t} />
                 <Link
                   href={`/tags/${slug(t)}`}
-                  className="-ml-2 text-sm font-semibold uppercase text-gray-600 dark:text-gray-300"
+                  className="-ml-2 text-sm font-semibold uppercase text-gray-600 active:bg-blue-600 dark:text-gray-300"
                   aria-label={`View posts tagged ${t}`}
                 ></Link>
               </div>
@@ -99,20 +126,28 @@ export default function ListLayoutWithTags({
       <div>
         <ul className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 xl:gap-16">
           {displayPosts.map((post) => {
-            const { path, date, title, summary, tags } = post
+            const { slug, date, title, images, tags } = post
+
+            const displayImage =
+              images && images.length > 0 ? images[0] : 'https://picsum.photos/seed/picsum/800/400'
             return (
-              <li key={path}>
+              <li key={slug}>
                 <article className="min-h-[300px] rounded-xl border border-gray-100 dark:border-gray-800">
                   {' '}
                   {/* Adjust the height as needed */}
                   <div className="space-y-2 xl:grid xl:grid-cols-1 xl:items-baseline xl:space-y-0">
                     {/* Hình ảnh mặc định (SVG) */}
-                    <div className="">
-                      <HeaderPost />
+                    <div className="relative h-52 w-full ">
+                      <Image
+                        src={displayImage}
+                        alt={title}
+                        fill
+                        className="rounded-t-xl object-cover"
+                      />
                     </div>
 
-                    <div className="space-y-5 p-3  xl:col-span-1">
-                      <div className="min-h-[70px] space-y-6">
+                    <div className="space-y-2 p-3  xl:col-span-1">
+                      <div className="min-h-[25px] space-y-6">
                         <div>
                           <h2 className="text-xl font-bold leading-8 tracking-tight">
                             <Link

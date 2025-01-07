@@ -15,7 +15,7 @@ export default function Footer() {
 
   return (
     <footer className=" mx-3 px-0 lg:mx-0">
-      <div className="container mx-auto mt-16 flex flex-col justify-between rounded-xl bg-white px-10 dark:bg-zinc-900 md:flex-row">
+      <div className="container mx-auto mt-5 flex flex-col justify-between rounded-xl bg-white px-10 dark:bg-zinc-900 md:flex-row">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
           <div className="space-y-2 pb-2 pt-6 md:space-y-5">
             <h5 className="md:leading-14 font-heading text-xl font-bold leading-9 tracking-tight dark:text-gray-100 sm:text-xl sm:leading-10 md:text-2xl">

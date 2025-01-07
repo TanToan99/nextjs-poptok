@@ -39,15 +39,16 @@ const Header = () => {
       : 'mt-4 bg-white dark:bg-zinc-900 scale-100 container' // Default styling when at the top
   }`
 
-  const logoClass = `flex items-center px-4 py-2 rounded-full ${isScrolledDown ? 'bg-white dark:bg-zinc-900' : 'bg-gray-50 dark:bg-zinc-900'}`
+  const logoClass = `flex items-center px-2 py-1 md:px-4 md:py-2 rounded-full ${isScrolledDown ? 'bg-white dark:bg-zinc-900' : 'bg-gray-50 dark:bg-zinc-900'}`
 
   return (
     <header className={headerClass}>
       <div aria-label={siteMetadata.headerTitle}>
         <div className={logoClass}>
-          <div className="mr-1 flex items-center">
+          <MobileNav />
+          <div className="mr-1 flex hidden items-center md:block">
             <Image src={Logo} height="23" alt="Logo" />
-            <span className="hidden md:block">
+            <span>
               <POPTOK />
             </span>
           </div>
@@ -76,7 +77,6 @@ const Header = () => {
       >
         {<ThemeSwitch />}
       </div>
-      <MobileNav />
     </header>
   )
 }

@@ -5,6 +5,7 @@ import { formatDate } from 'pliny/utils/formatDate'
 import siteMetadata from '../data/siteMetadata'
 import Tag from './Tag'
 import { HeaderPost } from './social-icons/icons'
+import Image from '@/components/Image'
 
 const MAX_DISPLAY = 8
 
@@ -21,19 +22,24 @@ export default function PostsPage({ posts }) {
       <ul className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 xl:gap-16">
         {!posts.length && 'No posts found.'}
         {posts.slice(0, MAX_DISPLAY).map((post, index) => {
-          const { slug, date, title, summary, tags } = post
+          const { slug, date, title, images, tags } = post
+          const displayImage =
+            images && images.length > 0 ? images[0] : 'https://picsum.photos/seed/picsum/800/400'
           return (
             <li key={slug}>
-              <article className="min-h-[300px] rounded-xl border border-gray-100 dark:border-gray-800">
-                {' '}
+              <article className="min-h-[250px] rounded-xl border border-gray-100 dark:border-gray-800">
                 {/* Adjust the height as needed */}
                 <div className="space-y-2 xl:grid xl:grid-cols-1 xl:items-baseline xl:space-y-0">
-                  {/* Hình ảnh mặc định (SVG) */}
-                  <div className="">
-                    <HeaderPost />
+                  <div className="relative h-36 w-full ">
+                    <Image
+                      src={displayImage}
+                      alt={title}
+                      fill
+                      className="rounded-t-xl object-cover"
+                    />
                   </div>
 
-                  <div className="space-y-5 p-3  xl:col-span-1">
+                  <div className="space-y-2 p-3  xl:col-span-1">
                     <div className="min-h-[70px] space-y-6">
                       <div>
                         <h2 className="text-xl font-bold leading-8 tracking-tight">
