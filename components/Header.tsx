@@ -33,11 +33,10 @@ const Header = () => {
     }
   }, [lastScrollY])
 
-  const headerClass = `fixed top-0 left-1/2 transform -translate-x-1/2 z-50 flex items-center justify-between w-full py-2 rounded-full transition-all duration-300 ${
-    isScrolledDown
+  const headerClass = `fixed top-0 left-1/2 transform -translate-x-1/2 z-50 flex items-center justify-between w-full py-2 rounded-full transition-all duration-300 ${isScrolledDown
       ? 'mt-4 transform' // Applies margin and transforms when scrolled down
       : 'mt-4 bg-white dark:bg-zinc-900 scale-100 container' // Default styling when at the top
-  }`
+    }`
 
   const logoClass = `flex items-center px-2 py-1 md:px-4 md:py-2 rounded-full ${isScrolledDown ? 'bg-white dark:bg-zinc-900' : 'bg-gray-50 dark:bg-zinc-900'}`
 
@@ -46,7 +45,7 @@ const Header = () => {
       <div aria-label={siteMetadata.headerTitle}>
         <div className={logoClass}>
           <MobileNav />
-          <div className="mr-1 flex hidden items-center md:block">
+          <div className="mr-1 hidden items-center md:flex">
             <Image src={Logo} height="23" alt="Logo" />
             <span>
               <POPTOK />
