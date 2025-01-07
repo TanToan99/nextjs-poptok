@@ -59,7 +59,7 @@ function Pagination({ totalPages, currentPage }: PaginationProps) {
               href={getHref(page)}
               className={`rounded-full px-3 py-1 ${
                 currentPage === page
-                  ? 'bg-blue-600 text-white'
+                  ? 'bg-poptok-600 text-white'
                   : 'bg-white text-gray-700 hover:bg-gray-300 dark:bg-gray-800'
               }`}
             >
@@ -114,7 +114,7 @@ export default function ListLayoutWithTags({
                 <Tag text={t} />
                 <Link
                   href={`/tags/${slug(t)}`}
-                  className="-ml-2 text-sm font-semibold uppercase text-gray-600 active:bg-blue-600 dark:text-gray-300"
+                  className="-ml-2 text-sm font-semibold uppercase text-gray-600 active:bg-poptok-600 dark:text-gray-300"
                   aria-label={`View posts tagged ${t}`}
                 ></Link>
               </div>
@@ -124,7 +124,7 @@ export default function ListLayoutWithTags({
       </div>
 
       <div>
-        <ul className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 xl:gap-16">
+        <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 xl:gap-8">
           {displayPosts.map((post) => {
             const { slug, date, title, images, tags } = post
 
@@ -167,14 +167,14 @@ export default function ListLayoutWithTags({
                       <div className="flex items-center justify-between text-xs font-medium leading-6 md:text-base">
                         <Link
                           href={`/blog/${slug}`}
-                          className="text-gray-500 hover:text-blue-600"
+                          className="text-gray-500 hover:text-poptok-600"
                           aria-label={`Read more: "${title}"`}
                         >
                           Đọc thêm &rarr;
                         </Link>
 
                         <dl>
-                          <dd className="text-base font-medium leading-6 text-blue-600">
+                          <dd className="text-base font-medium leading-6 text-poptok-600">
                             <time dateTime={date}>{formatDate(date, siteMetadata.locale)}</time>
                           </dd>
                         </dl>

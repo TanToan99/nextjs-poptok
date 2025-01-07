@@ -3,6 +3,7 @@ import { BentoDemo } from '../components/bento-features'
 import PricingPage from '../components/pricing'
 import PostsPage from '../components/Posts'
 import {
+  ArrowRightIcon,
   Banner,
   OrderBanner,
   OrderLayoutBanner,
@@ -16,7 +17,7 @@ export default function Home({ posts }) {
   return (
     <>
       <div className="mx-3 lg:mx-0">
-        <section className="container relative mb-6 mt-24 min-h-[600px] space-y-6 overflow-hidden rounded-lg bg-blue-600 lg:py-10">
+        <section className="container relative mb-6 mt-24 min-h-[600px] space-y-6 overflow-hidden rounded-lg bg-poptok-500 lg:py-10">
           <div className="absolute inset-0 z-0">
             <Banner className="h-full w-full" />
           </div>
@@ -42,7 +43,7 @@ export default function Home({ posts }) {
           <div className="grid w-full gap-4 text-white ">
             {/* Banner SVG */}
             {/* Content Section */}
-            <div className="z-10 mx-auto mt-20 flex max-w-[64rem] flex-col items-center gap-4 text-center sm:mb-10 lg:mb-20 lg:mt-0">
+            <div className="z-10 mx-auto mt-20 flex max-w-[64rem] flex-col items-center gap-4 text-center sm:mb-10 md:gap-10 lg:mb-20 lg:mt-0">
               <p className="sm:text-md max-w-[42rem] text-xs leading-normal sm:leading-8">
                 Hơn 200+ doanh nghiệp tin tưởng
               </p>
@@ -55,12 +56,12 @@ export default function Home({ posts }) {
                 Đồng hành cùng người bán và nhà sáng tạo nội dung với giải pháp bán hàng toàn diện,
                 giúp doanh nghiệp bứt phá doanh thu trên TikTok Shop.
               </p>
-              <div className="cursor-pointer space-x-4">
-                <Link
-                  href="https://tiktok.poptok.net/login"
-                  className="rounded-full bg-blue-700 px-7 py-3 text-xs text-white hover:bg-blue-800"
-                >
-                  Bắt đầu
+              <div className="flex cursor-pointer flex-row space-x-4">
+                <Link href="https://tiktok.poptok.net">
+                  <button className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-black transition hover:bg-gray-200 dark:bg-black dark:text-poptok-600">
+                    Trải nghiệm ngay
+                    <ArrowRightIcon className="h-5 w-5" />
+                  </button>
                 </Link>
               </div>
             </div>
@@ -72,15 +73,15 @@ export default function Home({ posts }) {
         >
           <div className="space-y-2 md:space-y-5">
             <h1 className="text-center text-4xl font-bold leading-10 tracking-tight text-gray-900 dark:text-white sm:text-5xl sm:leading-10 md:text-6xl">
-              <span className="text-blue-600">Tính Năng</span> Quản Lý <br></br> Bán Hàng{' '}
-              <span className="text-blue-600">Toàn Diện</span>
+              <span className="text-poptok-600">Tính Năng</span> Quản Lý <br></br> Bán Hàng{' '}
+              <span className="text-poptok-600">Toàn Diện</span>
             </h1>
           </div>
           <BentoDemo />
         </section>
         <section
           id="pricing"
-          className="container mt-6 space-y-6 rounded-lg bg-blue-600 py-8 md:py-12 lg:py-10"
+          className="container mt-6 space-y-2 rounded-lg bg-poptok-500 py-8 md:py-12 lg:py-10"
         >
           <PricingPage />
         </section>

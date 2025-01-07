@@ -5,7 +5,7 @@ import siteMetadata from '@/data/siteMetadata'
 import headerNavLinks from '@/data/headerNavLinks'
 import Logo from '@/data/logo.png'
 import Poptok from '@/data/poptok.png'
-import Link from './Link'
+import Link from 'next/link'
 import MobileNav from './MobileNav'
 import ThemeSwitch from './ThemeSwitch'
 import Image from 'next/image'
@@ -58,17 +58,20 @@ const Header = () => {
       {!isScrolledDown && (
         <div className="no-scrollbar hidden items-center space-x-4 overflow-x-auto rounded-full bg-gray-50 px-3 py-1 dark:bg-zinc-800 sm:space-x-6 md:flex">
           {headerNavLinks
+
             .filter((link) => link.href !== '/')
-            .map((link) => (
-              <Link
-                key={link.title}
-                href={link.href}
-                className="group relative inline-flex h-10 w-max items-center justify-center rounded-md bg-background bg-transparent px-4 py-2 text-sm transition-colors hover:text-blue-600 active:text-blue-600 disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50"
-              >
-                {link.title}
-                <span className="absolute bottom-0 left-1/2 h-1.5 w-1.5 -translate-x-1/2 transform rounded-full bg-transparent transition-all active:bg-blue-600 group-hover:bg-blue-600"></span>
-              </Link>
-            ))}
+            .map((link) => {
+              return (
+                <Link
+                  key={link.title}
+                  href={link.href}
+                  className="group relative inline-flex h-10 w-max items-center justify-center rounded-md bg-background bg-transparent px-4 py-2 text-sm transition-colors hover:text-poptok-600 active:text-poptok-600 disabled:pointer-events-none disabled:opacity-50 "
+                >
+                  {link.title}
+                  <span className="absolute bottom-0 left-1/2 h-1.5 w-1.5 -translate-x-1/2 transform rounded-full bg-transparent transition-all active:bg-poptok-600 group-hover:bg-poptok-600"></span>
+                </Link>
+              )
+            })}
         </div>
       )}
       {/* Ẩn phần theme switch khi cuộn xuống */}

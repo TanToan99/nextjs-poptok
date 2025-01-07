@@ -18,7 +18,7 @@ export default function Footer() {
       <div className="container mx-auto mt-5 flex flex-col justify-between rounded-xl bg-white px-10 dark:bg-zinc-900 md:flex-row">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
           <div className="space-y-2 pb-2 pt-6 md:space-y-5">
-            <h5 className="md:leading-14 font-heading text-xl font-bold leading-9 tracking-tight dark:text-gray-100 sm:text-xl sm:leading-10 md:text-2xl">
+            <h5 className="md:leading-14 font-heading text-xl font-bold leading-9 tracking-tight dark:text-gray-100 sm:text-xl sm:leading-10 md:text-4xl">
               Giữ kết nối để được ưu tiên trải nghiệm các tính năng mới và các sự kiện hỗ trợ của
               chúng tôi.
             </h5>
@@ -35,7 +35,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="container mx-auto mt-5 flex flex-col justify-between rounded-full bg-white px-4 py-4 dark:bg-zinc-900 md:flex-row">
+      <div className="container mx-auto my-5 flex flex-col justify-between rounded-full bg-white p-4 dark:bg-zinc-900 md:flex-row">
         <div className="ml-4 text-sm text-black dark:text-white md:mb-0">
           <div className="flex space-x-2">
             <div>{`© ${new Date().getFullYear()}`}</div>

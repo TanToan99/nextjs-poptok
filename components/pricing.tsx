@@ -9,13 +9,13 @@ import { ArrowRightIcon, TrailerIcon, VerifyIcon } from './social-icons/icons'
 export default function PricingPage() {
   return (
     <>
-      <section className="container flex flex-col gap-6 text-white md:max-w-[64rem] md:py-2">
+      <section className="container flex flex-col gap-6 text-white md:max-w-[64rem]">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
-          <div className="space-y-2 pb-2 md:space-y-5">
+          <div className="pb-2">
             <h1 className="text-center text-4xl font-bold leading-10 tracking-tight text-white sm:text-5xl sm:leading-10 md:text-left md:text-6xl">
               Bảng Giá
             </h1>
-            <h3 className="font-heading md:text-md text-center text-sm md:text-left xl:text-2xl">
+            <h3 className="font-heading md:text-md pt-5 text-center text-sm md:text-left xl:text-2xl">
               ALL IN ONE
             </h3>
             <p className="md:text-md text-center text-sm md:text-left xl:text-xl">
@@ -26,7 +26,7 @@ export default function PricingPage() {
           <div className="mx-auto flex w-full flex-col gap-4 md:max-w-[58rem]">
             <div className="flex flex-col gap-4 text-center">
               <div className="flex flex-col items-center md:flex-row md:items-center md:justify-center">
-                <h4 className="font-heading flex items-baseline text-8xl">
+                <h4 className="font-heading flex items-baseline text-9xl">
                   <span className="text-4xl font-bold">$</span> 3.99
                 </h4>
               </div>
@@ -43,11 +43,11 @@ export default function PricingPage() {
           </div>
         </div>
       </section>
-      <section className="container flex flex-col gap-6 text-white md:max-w-[64rem] md:py-2">
+      <section className="container flex flex-col gap-6 text-white md:max-w-[64rem]">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
           <div className="space-y-2 pb-2 md:space-y-5">
             <div className="grid grid-cols-1 gap-3 px-8 text-sm md:grid-cols-2 xl:px-0">
-              <ul className="space-y-3">
+              <ul className="space-y-3 md:pr-10">
                 <li className="flex items-center border-b">
                   <VerifyIcon /> Đồng bộ thời gian thực
                 </li>
@@ -61,7 +61,7 @@ export default function PricingPage() {
                   <VerifyIcon /> Quản lý Payouts
                 </li>
               </ul>
-              <ul className="space-y-3">
+              <ul className="space-y-3 md:pr-10">
                 <li className="flex items-center border-b">
                   <VerifyIcon /> Chốt sổ doanh thu
                 </li>

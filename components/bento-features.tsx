@@ -54,7 +54,7 @@ const features = [
 
 export async function BentoDemo() {
   return (
-    <BentoGrid className="grid-cols-8 lg:grid-cols-12">
+    <BentoGrid className="grid-cols-8 py-10 lg:grid-cols-12">
       {features.map((feature) => (
         <BentoCard key={feature.name} {...feature} />
       ))}

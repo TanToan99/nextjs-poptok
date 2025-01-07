@@ -5,16 +5,25 @@ import { useTheme } from 'next-themes'
 import { Menu, RadioGroup, Transition } from '@headlessui/react'
 
 const Sun = () => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 20 20"
-    fill="#1E5EFF"
-    className="group:hover:text-blue-100 h-6 w-6"
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 45 45" fill="none">
     <path
-      fillRule="evenodd"
-      d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
-      clipRule="evenodd"
+      d="M22.4155 29C26.0054 29 28.9155 26.0899 28.9155 22.5C28.9155 18.9101 26.0054 16 22.4155 16C18.8257 16 15.9155 18.9101 15.9155 22.5C15.9155 26.0899 18.8257 29 22.4155 29Z"
+      fill="#1E5EFF"
+      stroke="#1E5EFF"
+      stroke-width="1.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M29.4255 15.49L29.5555 15.36L29.4255 15.49ZM15.2755 29.64L15.4055 29.51L15.2755 29.64ZM22.4155 12.58V12.5V12.58ZM22.4155 32.5V32.42V32.5ZM12.4955 22.5H12.4155H12.4955ZM32.4155 22.5H32.3355H32.4155ZM15.4055 15.49L15.2755 15.36L15.4055 15.49ZM29.5555 29.64L29.4255 29.51L29.5555 29.64Z"
+      fill="#1E5EFF"
+    />
+    <path
+      d="M29.5555 29.64L29.4255 29.51M29.4255 15.49L29.5555 15.36L29.4255 15.49ZM15.2755 29.64L15.4055 29.51L15.2755 29.64ZM22.4155 12.58V12.5V12.58ZM22.4155 32.5V32.42V32.5ZM12.4955 22.5H12.4155H12.4955ZM32.4155 22.5H32.3355H32.4155ZM15.4055 15.49L15.2755 15.36L15.4055 15.49Z"
+      stroke="#1E5EFF"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
     />
   </svg>
 )
@@ -23,7 +32,7 @@ const Moon = () => (
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 20 20"
     fill="#1E5EFF"
-    className="group:hover:text-blue-100 h-6 w-6"
+    className="group:hover:text-poptok-100 h-6 w-6"
   >
     <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
   </svg>
@@ -37,7 +46,7 @@ const Monitor = () => (
     strokeWidth="2"
     strokeLinecap="round"
     strokeLinejoin="round"
-    className="group:hover:text-blue-100 h-6 w-6"
+    className="group:hover:text-poptok-100 h-6 w-6"
   >
     <rect x="3" y="3" width="14" height="10" rx="2" ry="2"></rect>
     <line x1="7" y1="17" x2="13" y2="17"></line>
@@ -56,7 +65,7 @@ const ThemeSwitch = () => {
   return (
     <div className="flex items-center">
       <Menu as="div" className="relative inline-block text-left">
-        <div className="dark:hover:text-primary-400 flex items-center justify-center hover:text-blue-300">
+        <div className="dark:hover:text-primary-400 flex items-center justify-center hover:text-poptok-300">
           <Menu.Button aria-label="Theme switcher">
             {mounted ? resolvedTheme === 'dark' ? <Moon /> : <Sun /> : <Blank />}
           </Menu.Button>
@@ -78,7 +87,7 @@ const ThemeSwitch = () => {
                     {({ active }) => (
                       <button
                         className={`${
-                          active ? 'bg-primary-600 hover:text-blue-600' : ''
+                          active ? 'bg-primary-600 hover:text-poptok-600' : ''
                         } group flex w-full items-center rounded-md px-2 py-2 text-sm`}
                       >
                         <div className="mr-2">
@@ -94,7 +103,7 @@ const ThemeSwitch = () => {
                     {({ active }) => (
                       <button
                         className={`${
-                          active ? 'bg-primary-600 hover:text-blue-600' : ''
+                          active ? 'bg-primary-600 hover:text-poptok-600' : ''
                         } group flex w-full items-center rounded-md px-2 py-2 text-sm`}
                       >
                         <div className="mr-2">
@@ -110,7 +119,7 @@ const ThemeSwitch = () => {
                     {({ active }) => (
                       <button
                         className={`${
-                          active ? 'bg-primary-600 hover:text-blue-600' : ''
+                          active ? 'bg-primary-600 hover:text-poptok-600' : ''
                         } group flex w-full items-center rounded-md px-2 py-2 text-sm`}
                       >
                         <div className="mr-2">

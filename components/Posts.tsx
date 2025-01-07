@@ -19,7 +19,7 @@ export default function PostsPage({ posts }) {
           </h1>
         </div>
       </div>
-      <ul className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 xl:gap-16">
+      <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 xl:gap-10">
         {!posts.length && 'No posts found.'}
         {posts.slice(0, MAX_DISPLAY).map((post, index) => {
           const { slug, date, title, images, tags } = post
@@ -57,14 +57,14 @@ export default function PostsPage({ posts }) {
                     <div className="flex items-center justify-between text-xs font-medium leading-6 md:text-base">
                       <Link
                         href={`/blog/${slug}`}
-                        className="text-gray-500 hover:text-blue-600"
+                        className="text-gray-500 hover:text-poptok-600"
                         aria-label={`Read more: "${title}"`}
                       >
                         Đọc thêm &rarr;
                       </Link>
 
                       <dl>
-                        <dd className="text-base font-medium leading-6 text-blue-600">
+                        <dd className="text-base font-medium leading-6 text-poptok-600">
                           <time dateTime={date}>{formatDate(date, siteMetadata.locale)}</time>
                         </dd>
                       </dl>

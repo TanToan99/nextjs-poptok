@@ -79,7 +79,7 @@ const MobileNav = () => {
                   <Link
                     key={link.title}
                     href={link.href}
-                    className="text-md hover:dark-text-gray-600 block rounded-full px-5 py-3 hover:bg-blue-700 hover:text-white"
+                    className="text-md hover:dark-text-gray-600 block rounded-full px-5 py-3 hover:bg-poptok-700 hover:text-white"
                     onClick={onToggleNav}
                   >
                     {link.title}

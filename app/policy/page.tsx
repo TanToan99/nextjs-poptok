@@ -16,8 +16,8 @@ const TermsOfService = () => {
               key={index}
               className={`flex w-full flex-col items-center justify-center gap-2 py-3 text-sm font-medium transition-all duration-200 sm:flex-row ${
                 activeTab === index
-                  ? 'border-b-2 border-blue-500 text-blue-500'
-                  : 'text-gray-500 hover:text-blue-500'
+                  ? 'border-b-2 border-blue-500 text-poptok-500'
+                  : 'text-gray-500 hover:text-poptok-500'
               }`}
               onClick={() => setActiveTab(index)}
             >

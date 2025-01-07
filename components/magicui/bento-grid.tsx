@@ -24,9 +24,11 @@ const BentoCard = ({
       className
     )}
   >
-    <Icon className="mb-4 h-10 w-10 text-blue-500" />
-    <h3 className="text-lg font-semibold text-blue-600">{name}</h3>
-    <p className="mt-2 text-sm text-gray-800 dark:text-white ">{description}</p>
+    <Icon className="mb-4 h-10 w-10 text-poptok-500" />
+    <h3 className="text-lg font-semibold text-poptok-600">{name}</h3>
+    <p className="mt-2 px-12 text-sm text-poptokdark-300 dark:text-poptokwhite-100">
+      {description}
+    </p>
   </div>
 )
 
