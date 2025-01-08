@@ -10,10 +10,12 @@ import MobileNav from './MobileNav'
 import ThemeSwitch from './ThemeSwitch'
 import Image from 'next/image'
 import { POPTOK } from './social-icons/icons'
+import { usePathname } from 'next/navigation'
 
 const Header = () => {
   const [isScrolledDown, setIsScrolledDown] = useState(false)
   const [lastScrollY, setLastScrollY] = useState(0)
+  const pathname = usePathname()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,14 +63,17 @@ const Header = () => {
 
             .filter((link) => link.href !== '/')
             .map((link) => {
+              const isActive = pathname === link.href
               return (
                 <Link
                   key={link.title}
                   href={link.href}
-                  className="group relative inline-flex h-10 w-max items-center justify-center rounded-md bg-background bg-transparent px-4 py-2 text-sm transition-colors hover:text-poptok-600 active:text-poptok-600 disabled:pointer-events-none disabled:opacity-50 "
+                  className={`group relative inline-flex h-10 w-max items-center justify-center rounded-md bg-background bg-transparent px-4 py-2 text-sm transition-colors hover:text-poptok-600 active:text-poptok-600 disabled:pointer-events-none disabled:opacity-50  ${isActive ? 'text-poptok-600' : ''} `}
                 >
                   {link.title}
-                  <span className="absolute bottom-0 left-1/2 h-1.5 w-1.5 -translate-x-1/2 transform rounded-full bg-transparent transition-all active:bg-poptok-600 group-hover:bg-poptok-600"></span>
+                  <span
+                    className={`absolute bottom-0 left-1/2 h-1.5 w-1.5 -translate-x-1/2 transform rounded-full transition-all group-hover:bg-poptok-600 ${isActive ? 'bg-poptok-600' : 'bg-transparent '}  `}
+                  ></span>
                 </Link>
               )
             })}

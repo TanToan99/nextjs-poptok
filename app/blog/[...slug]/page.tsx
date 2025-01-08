@@ -57,7 +57,7 @@ export async function generateMetadata({
       title: post.title,
       description: post.summary,
       siteName: siteMetadata.title,
-      locale: 'en_US',
+      locale: 'vi-VN',
       type: 'article',
       publishedTime: publishedAt,
       modifiedTime: modifiedAt,
@@ -108,15 +108,21 @@ export default async function Page({ params }: { params: { slug: string[] } }) {
 
   return (
     <>
-      <div className="mt-20">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
-        <Layout content={mainContent} authorDetails={authorDetails} next={next} prev={prev}>
-          <MDXLayoutRenderer code={post.body.code} components={components} toc={post.toc} />
-        </Layout>
-      </div>
+      <section className="mt-24 w-screen ">
+        <div className="container mx-auto rounded-xl bg-white px-4 dark:bg-zinc-900">
+          <section className="container space-y-6 dark:bg-transparent md:py-12 lg:py-10">
+            <div className="mx-auto max-w-4xl">
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+              />
+              <Layout content={mainContent} authorDetails={authorDetails} next={next} prev={prev}>
+                <MDXLayoutRenderer code={post.body.code} components={components} toc={post.toc} />
+              </Layout>
+            </div>
+          </section>
+        </div>
+      </section>
     </>
   )
 }
