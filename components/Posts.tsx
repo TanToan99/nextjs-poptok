@@ -24,7 +24,7 @@ export default function PostsPage({ posts }) {
         {posts.slice(0, MAX_DISPLAY).map((post, index) => {
           const { slug, date, title, images, tags } = post
           const displayImage =
-            images && images.length > 0 ? images[0] : 'https://picsum.photos/seed/picsum/800/400'
+            images && images.length > 0 ? images[0] : '/static/images/introduce.png'
           return (
             <li key={slug}>
               <article className="min-h-[250px] rounded-xl border border-gray-100 dark:border-gray-800">

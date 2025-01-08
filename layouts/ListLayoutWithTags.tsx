@@ -129,7 +129,7 @@ export default function ListLayoutWithTags({
             const { slug, date, title, images, tags } = post
 
             const displayImage =
-              images && images.length > 0 ? images[0] : 'https://picsum.photos/seed/picsum/800/400'
+              images && images.length > 0 ? images[0] : '/static/images/introduce.png'
             return (
               <li key={slug}>
                 <article className="min-h-[300px] rounded-xl border border-gray-100 dark:border-gray-800">
