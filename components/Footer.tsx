@@ -3,7 +3,7 @@
 import Link from './Link'
 import siteMetadata from '@/data/siteMetadata'
 import SocialIcon from '@/components/social-icons'
-import { FeedbackIcon } from './social-icons/icons'
+import { ArrowTopIcon, FeedbackIcon } from './social-icons/icons'
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -45,7 +45,7 @@ export default function Footer() {
           </div>
           <div>Developed by @{siteMetadata.author}</div>
         </div>
-        <div className="mr-4 mt-4 flex hidden flex-wrap justify-center space-x-2 text-sm md:block md:justify-end">
+        <div className="mr-4 mt-2 flex hidden flex-row justify-center space-x-2 text-sm md:block md:justify-end">
           <Link href="/policy" className="text-gray-500 dark:text-gray-400">
             Chính sách
           </Link>
@@ -55,9 +55,10 @@ export default function Footer() {
               e.preventDefault() // Ngừng hành vi mặc định của liên kết
               scrollToTop() // Cuộn lên đầu trang
             }}
-            className="cursor-pointer text-black dark:text-white"
+            className="flex inline-flex cursor-pointer text-black dark:text-white"
           >
             Trở về đầu trang
+            <ArrowTopIcon />
           </a>
         </div>
       </div>

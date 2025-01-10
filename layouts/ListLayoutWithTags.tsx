@@ -60,7 +60,7 @@ function Pagination({ totalPages, currentPage }: PaginationProps) {
               className={`rounded-full px-3 py-1 ${
                 currentPage === page
                   ? 'bg-poptok-600 text-white'
-                  : 'bg-white text-gray-700 hover:bg-gray-300 dark:bg-gray-800'
+                  : ' text-gray-800 hover:bg-poptok-600 dark:text-gray-300 dark:hover:bg-poptok-600'
               }`}
             >
               {page}
@@ -73,7 +73,7 @@ function Pagination({ totalPages, currentPage }: PaginationProps) {
           className={`rounded-full  p-2 ${
             currentPage === totalPages
               ? 'cursor-not-allowed opacity-50'
-              : 'hover:bg-gray-300 dark:bg-gray-700 dark:hover:bg-gray-600'
+              : 'hover:bg-poptok-600 dark:hover:text-white'
           }`}
           disabled={currentPage === totalPages}
         >
@@ -152,7 +152,7 @@ export default function ListLayoutWithTags({
                           <h2 className="text-xl font-bold leading-8 tracking-tight">
                             <Link
                               href={`/blog/${slug}`}
-                              className="text-gray-900 dark:text-gray-100"
+                              className="capitalize text-gray-900 dark:text-gray-100"
                             >
                               {title}
                             </Link>

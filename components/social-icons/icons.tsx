@@ -319,6 +319,36 @@ export function VerifyIcon(svgProps: SVGProps<SVGSVGElement>) {
     </svg>
   )
 }
+
+export function ArrowTopIcon(svgProps: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="32"
+      height="32"
+      viewBox="0 0 32 32"
+      fill="none"
+      className="ml-1 h-5 w-5 stroke-black dark:stroke-white"
+    >
+      <rect x="0.5" y="0.5" width="31" height="31" rx="15.5" />
+      <path
+        d="M9.92969 13.5696L15.9997 7.49958L22.0697 13.5696"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M16 24.4996L16 7.66964"
+        stroke-width="1.5"
+        stroke-miterlimit="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+  )
+}
+
 export function ArrowLeftIcon(svgProps: SVGProps<SVGSVGElement>) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" width="15" height="16" viewBox="0 0 15 16" fill="none">
@@ -500,11 +530,8 @@ export function Banner(svgProps: SVGProps<SVGSVGElement>) {
     <svg
       xmlns="http://www.w3.org/2000/svg"
       fill="none"
-      width="100%"
-      height="100%"
-      viewBox="0 0 100 100"
+      viewBox="0 0 1350 600"
       preserveAspectRatio="xMidYMid meet"
-      className="max-h-full max-w-full"
       {...svgProps}
     >
       <g>

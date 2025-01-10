@@ -43,7 +43,10 @@ export default function PostsPage({ posts }) {
                     <div className="min-h-[70px] space-y-6">
                       <div>
                         <h2 className="text-xl font-bold leading-8 tracking-tight">
-                          <Link href={`/blog/${slug}`} className="text-gray-900 dark:text-gray-100">
+                          <Link
+                            href={`/blog/${slug}`}
+                            className="capitalize text-gray-900 dark:text-gray-100"
+                          >
                             {title}
                           </Link>
                         </h2>

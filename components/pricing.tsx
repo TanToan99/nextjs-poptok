@@ -26,8 +26,9 @@ export default function PricingPage() {
           <div className="mx-auto flex w-full flex-col gap-4 md:max-w-[58rem]">
             <div className="flex flex-col gap-4 text-center">
               <div className="flex flex-col items-center md:flex-row md:items-center md:justify-center">
-                <h4 className="font-heading flex items-baseline text-9xl">
-                  <span className="text-4xl font-bold">$</span> 3.99
+                <h4 className="flex items-baseline text-9xl font-bold">
+                  <span className="mt-4 self-start text-4xl font-bold leading-none">$</span>
+                  3.99
                 </h4>
               </div>
               <div className="flex flex-col items-center justify-center gap-4 lg:flex-row">

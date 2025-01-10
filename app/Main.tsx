@@ -18,7 +18,7 @@ export default function Home({ posts }) {
     <>
       <div className="mx-3 lg:mx-0">
         <section className="container relative mb-6 mt-24 min-h-[600px] space-y-6 overflow-hidden rounded-lg bg-poptok-500 lg:py-10">
-          <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 z-0 flex items-center justify-center">
             <Banner className="h-full w-full" />
           </div>
 
@@ -43,8 +43,8 @@ export default function Home({ posts }) {
           <div className="grid w-full gap-4 text-white ">
             {/* Banner SVG */}
             {/* Content Section */}
-            <div className="z-10 mx-auto mt-20 flex max-w-[64rem] flex-col items-center gap-4 text-center sm:mb-10 md:gap-10 lg:mb-20 lg:mt-0">
-              <p className="sm:text-md max-w-[42rem] text-xs leading-normal sm:leading-8">
+            <div className="z-10 mx-auto mt-20 flex max-w-[64rem] flex-col items-center gap-4 text-center sm:mb-10 lg:mb-20 lg:mt-0">
+              <p className="sm:text-md mt-10 max-w-[42rem] text-xs leading-normal sm:leading-8">
                 Hơn 200+ doanh nghiệp tin tưởng
               </p>
               <h1 className="max-w-[13rem] text-4xl font-bold sm:max-w-[20rem] sm:text-5xl md:max-w-[56rem] md:text-6xl lg:text-7xl">
@@ -52,11 +52,11 @@ export default function Home({ posts }) {
                 <br />
                 Vận Hành TikTok Shop
               </h1>
-              <p className="sm:text-md max-w-[45rem] leading-normal sm:leading-8">
+              <p className=" sm:text-md mt-6 max-w-[45rem] leading-normal sm:leading-8">
                 Đồng hành cùng người bán và nhà sáng tạo nội dung với giải pháp bán hàng toàn diện,
                 giúp doanh nghiệp bứt phá doanh thu trên TikTok Shop.
               </p>
-              <div className="flex cursor-pointer flex-row space-x-4">
+              <div className="mt-6 flex cursor-pointer flex-row space-x-4">
                 <Link href="https://tiktok.poptok.net">
                   <button className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-black transition hover:bg-gray-200 dark:bg-black dark:text-poptok-600">
                     Trải nghiệm ngay
