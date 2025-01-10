@@ -7,6 +7,7 @@ import tagData from 'app/tag-data.json'
 import { genPageMetadata } from 'app/seo'
 import { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import DefaultPost from '../../../components/defaultPost'
 
 export async function generateMetadata({ params }: { params: { tag: string } }): Promise<Metadata> {
   const tag = decodeURI(params.tag)
@@ -41,5 +42,12 @@ export default function TagPage({ params }: { params: { tag: string } }) {
   if (filteredPosts.length === 0) {
     return notFound()
   }
-  return <ListLayout posts={filteredPosts} title={title} />
+  return (
+    <>
+      <DefaultPost />
+      <div className="container mt-6 space-y-6 rounded-lg bg-slate-50 bg-white py-8 dark:bg-zinc-900 md:py-12 lg:py-10 ">
+        <ListLayout posts={filteredPosts} title={title} />
+      </div>
+    </>
+  )
 }

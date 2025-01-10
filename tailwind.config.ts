@@ -20,6 +20,9 @@ const config = {
       },
     },
     extend: {
+      scale: {
+        '85': '.85',
+      },
       zIndex: {
         '1000': '1000',
       },
@@ -74,6 +77,39 @@ const config = {
         card: {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
+        },
+        poptok: {
+          100: '#E5F0FF', // Rất nhạt
+          200: '#B8D4FF', // Nhạt hơn
+          300: '#8AB8FF', // Trung bình
+          400: '#5C9CFF', // Sáng vừa
+          500: '#1E5EFF', // Màu chính
+          600: '#1A52E6', // Tối hơn
+          700: '#1543BF', // Rất tối
+          800: '#102F8A', // Cực tối
+          900: '#0B1F61', // Tối nhất
+        },
+        poptokdark: {
+          100: '#E3E4E6', // Rất nhạt
+          200: '#C8CACD', // Nhạt hơn
+          300: '#5F6368', // Màu chính
+          400: '#4E5256', // Tối hơn
+          500: '#3D4044', // Đậm hơn
+          600: '#2F3236', // Đậm hơn nữa
+          700: '#24272A', // Rất đậm
+          800: '#181A1D', // Cực đậm
+          900: '#0C0D0F', // Tối nhất
+        },
+        poptokwhite: {
+          100: '#E8EAED', // Rất nhạt
+          200: '#DADCDF', // Nhạt hơn
+          300: '#C2C5CA', // Nhạt vừa
+          400: '#A5A9B0', // Trung tính
+          500: '#878C96', // Tối hơn
+          600: '#696D74', // Đậm hơn
+          700: '#4D5058', // Rất đậm
+          800: '#35383C', // Cực đậm
+          900: '#1D1F21', // Tối nhất
         },
       },
       borderRadius: {

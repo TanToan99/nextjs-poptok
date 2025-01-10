@@ -2,13 +2,13 @@
 const siteMetadata = {
   title: 'POPTOK - Hệ thống quản lý Tiktok Shop',
   author: 'Tantoan99',
-  headerTitle: 'POPTOK',
-  description: 'POPTOK - Hệ thống quản lý Tiktok Shop US',
+  headerTitle: 'poptok',
+  description: 'poptok - Hệ thống quản lý Tiktok Shop US',
   language: 'en-us',
   theme: 'system', // system, dark or light
   siteUrl: 'https://poptok.net',
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
-  locale: 'en-US',
+  locale: 'vi-VN',
   // set to true if you want a navbar fixed to the top
   stickyNav: false,
   analytics: {
