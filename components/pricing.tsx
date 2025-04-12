@@ -9,11 +9,11 @@ import { ArrowRightIcon, TrailerIcon, VerifyIcon } from './social-icons/icons'
 export default function PricingPage() {
   return (
     <>
-      <section className="container flex flex-col gap-6 text-white md:max-w-[64rem]">
+      {/* <section className="container flex flex-col gap-6 text-white md:max-w-[64rem]">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[7fr_4fr]">
           <div className="pb-2">
             <h1 className="text-center text-4xl font-bold leading-10 tracking-tight text-white sm:text-5xl sm:leading-10 md:text-left md:text-6xl">
-              Bảng Giá
+              UNLOCK
             </h1>
             <h3 className="font-heading md:text-md pt-5 text-center text-sm md:text-left xl:text-2xl">
               ALL IN ONE
@@ -82,7 +82,7 @@ export default function PricingPage() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </>
   )
 }
